@@ -1,1 +1,1 @@
-Welcome to the nixos-config wiki!
+This wiki collect my solutions to problems I met during using NixOS.
